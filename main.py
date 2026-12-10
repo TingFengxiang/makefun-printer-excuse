@@ -4,4 +4,9 @@
 Prints the entry text.
 """
 
-print("""The printer died because it saw the deadline, read the 47-page report, and chose early retirement over toner.""")
+# The excuse: what the printer saw, what it read, what it chose.
+SETUP = "The printer died because it saw the deadline,"
+BEAT = "read the 47-page report,"
+PUNCHLINE = "and chose early retirement over toner."
+
+print(f"{SETUP} {BEAT} {PUNCHLINE}")
